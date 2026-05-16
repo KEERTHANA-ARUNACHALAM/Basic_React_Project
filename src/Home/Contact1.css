@@ -1,0 +1,24 @@
+body{
+    background-color: pink;
+}
+.contact{
+    position: relative;
+    left: 100px;
+    top: 50px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    text-align: center;
+}
+.contact1{
+    top: 50px;
+    position: relative;
+}
+.ecm{
+    margin-left: 530px;
+    color: black;
+    text-shadow: 
+        5px 5px 5px palevioletred;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}

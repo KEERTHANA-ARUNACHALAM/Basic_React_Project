@@ -1,0 +1,129 @@
+/* /* .head{
+    background-color: aquamarine;
+    border-top-left-radius: 50px;
+    border-top-right-radius:50px ;
+    border-bottom-left-radius:50px ;
+    border-bottom-right-radius: 50px; 
+    height: 50px;
+    text-align: center;
+    padding-top: 15px;
+    width: 1000px;
+    margin-left: 250px;
+    margin-top: 0%; 
+}  */
+/* body{
+    background-image: url('https://img.freepik.com/premium-photo/white-wall-with-blue-yellow-ball-it_1290686-24630.jpg?w=996');
+       background-position: center;   
+    background-size: cover;  
+     height: 900px;  
+      
+   
+} */
+
+body{
+    background-color: pink;
+}
+ .Form{
+    background-color: lavender;
+    border-radius: 30px;
+    height:430px;
+    width: 400px;
+    margin-top: 50px;
+   padding: 10px;
+   padding-top: 30px;
+   border-left-style:groove;
+    border-top-style:groove;
+    border-color:rgb(238, 169, 192);
+     
+ }
+ .input1{
+    width:250px; 
+    border-radius: 10px;
+    border-color: black;
+    border-right-style:groove;
+     border-bottom-style:groove;
+     padding: 10px;
+ }
+ .input2{
+    width:250px; 
+    border-radius: 10px;
+    border-color: black;
+    border-right-style:groove;
+     border-bottom-style:groove;
+     padding: 10px;
+     margin-left: 5px;
+ }
+ .input3{
+    width:250px; 
+    border-radius: 10px;
+    border-color: black;
+    border-right-style:groove;
+     border-bottom-style:groove;
+     padding: 10px;
+     margin-left: 5px;
+ }
+.submit{
+    background-color: pink;
+    border-radius: 20px;
+    border-left-style:groove;
+     border-top-style:groove;
+     padding: 5px;
+     width: 80px;
+}
+.maincircle{
+    background-color:lavenderblush;
+     height: 100px;
+     width: 100px;
+     position: relative;
+     z-index: 1;
+     border-radius: 50%;
+     left: 145px;
+     top: -445px;
+}
+.circle1{
+    background-color: lavender;
+    height: 110px;
+    width: 110px;
+    position: relative;
+    border-radius: 50%;
+    top: -625px;
+    left: 110px;
+}
+.circle2{
+    background-color: lavender;
+    height: 110px;
+    width: 110px;
+    position: relative;
+    border-radius: 50%;
+    top: -715px;
+    left: 205px;
+}
+.circle3{
+    background-color: lavender;
+    height: 110px;
+    width: 110px;
+    position: relative;
+    border-radius: 50%;
+    top: -730px;
+    left: 210px;
+}
+.circle4{
+ 
+    background-color: lavender;
+    height: 110px;
+    width: 110px;
+    position: relative;
+    border-radius: 50%;
+    top: -800px;
+    left: 120px;
+}
+.circle5{
+ 
+    background-color: lavender;
+    height: 110px;
+    width: 110px;
+    position: relative;
+    border-radius: 50%;
+    top: -980px;
+    left:60px
+}

@@ -1,0 +1,68 @@
+body
+{
+    background-color: pink;
+}
+.bar{
+    height: 100px;
+    width: 1550px;
+    background-color: lavender;
+    border-style: double;
+    border-width: 5px;
+    border-color: palevioletred;
+}
+.heads1{
+    color: black;
+    position: relative;
+    text-shadow: 
+        5px 5px 5px palevioletred;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        left: 500px;
+}
+.images1{
+    height: 200px;
+    width: 200px;
+    position: relative;
+    top: 100px;
+    left: 100px;
+}
+.images2{
+    height: 200px;
+    width: 200px;
+    position: relative;
+    top: -105px;
+    left: 310px;
+}
+.images3{
+    height: 200px;
+    width: 200px;
+    position: relative;
+    top: -100px;
+    left: 100px;
+}
+.images4{
+    height: 200px;
+    width: 200px;
+    position: relative;
+    top: -305px;
+    left: 310px;
+}
+.alignment1{
+    position: relative;
+    top: -280px;
+    left: 100px;
+}
+.alignment2{
+    position: relative;
+    top: -330px;
+    left: 150px;
+}
+.alignment3{
+    position: relative;
+    left: 700px;
+    top: -700px;
+}
+.alignment4{
+    position: relative;
+    left: 700px;
+    top: -700px;
+}

@@ -1,0 +1,219 @@
+body{
+    background-color: pink;
+}
+.A{
+    height: 100px;
+    width: 1550px;
+    background-color: lavender;
+    border-style: double;
+    border-width: 5px;
+    border-color: palevioletred;
+    display: flex;
+    
+    /* opacity: 0.5; */
+    
+}
+.cir{
+    height: 70px;
+    width: 70px;
+    background-color:pink;
+    border-radius: 50%;
+    margin-top: 15px;
+    position: relative;
+    left: 510px;
+    top: 6px;
+}
+.a{
+    margin-left: 530px;
+    color: black;
+    text-shadow: 
+        5px 5px 5px palevioletred;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.cir1{
+    height: 30px;
+    width: 30px;
+    background-color: pink;
+    border-radius: 50%;
+    position: relative;
+    left: 540px;
+    top: 4px;
+  
+}
+.cir2{
+    top: 4px;
+    height: 30px;
+    width: 30px;
+    background-color: pink;
+    border-radius: 50%;
+    position: relative;
+    left: 610px;
+    
+}
+.smallcircle2{
+    height: 7px;
+    width: 7px;
+    background-color: black;
+    border-radius: 50%;
+    position: relative;
+    z-index: 1;
+    left: 605px;
+    top: 39px;
+    
+}
+.smallcircle1{
+    height: 7px;
+    width: 7px;
+    background-color: black;
+    border-radius: 50%;
+    position: relative;
+    z-index: 1;
+    left: 620px;
+    top: 39px;
+}
+
+
+/* .rounded-triangle {
+    width: 10px;
+    height: 10px;
+    background-color: black;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+    border-radius: 15px;
+} */
+
+  .triangle {
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 10px solid black; 
+    position: relative;
+    left: 625px;
+    top: 58px;
+    z-index: 1;
+    border-radius: 50%;
+}  
+ 
+/* .B{
+    height: 500px;
+    width: 500px;
+    border-color: black;
+    border-width: 1px;
+    border-style: solid;
+} */
+/* .outlined-text {
+    font-size: 48px;
+    color: white;
+    text-shadow: 
+        2px 2px 5px black 
+} */
+ .grid{
+    height: 1000px;
+    width: 120px;
+   background-color: lavender;
+   padding-top: 50px;
+    border-right-style: double;
+    border-width: 5px;
+    border-color: palevioletred;
+    margin: 0%;
+    list-style-type: none;
+ }
+  .align{
+    margin-left: 1100px;
+
+ }
+ .align1{
+    display: flex;
+    
+ }  
+   .para{
+    margin-left: 1100px;
+    margin-top: -1000px;
+    
+   }
+   .box{
+    height: 120px;
+    width: 120px;
+    border-radius: 70px;
+    background-color:lavenderblush;
+    border-style: solid;
+    border-color: black;
+    position: relative;
+    left: 500px;
+    top: -90px;
+   }
+  .image1{
+    height: 100px;
+    width: 100px;
+    border-radius: 60px;
+    position: relative;
+    top: -320px;
+    left: 700px;
+    border-style: solid;
+    border-color: black;
+  }
+  .image2{
+    height: 100px;
+    width: 100px;
+    border-radius: 60px;
+    position: relative;
+    top: -510px;
+    left: 500px;
+    border-style: solid;
+    border-color: black;
+  }
+  .image3{
+    height: 100px;
+    width: 100px;
+    border-radius: 60px;
+    position: relative;
+    top: -520px;
+    left: 300px;
+    border-style: solid;
+    border-color: black;
+  }
+  .image4{
+    height: 100px;
+    width: 100px;
+    border-radius: 60px;
+    position: relative;
+    top: -450px;
+    left: 300px;
+    border-style: solid;
+    border-color: black;
+  }
+  .image5{
+    height: 100px;
+    width: 100px;
+    border-radius: 60px;
+    position: relative;
+    top: -550px;
+    left: 700px;
+    border-style: solid;
+    border-color: black;
+  }
+  .image6{
+    height: 100px;
+    width: 100px;
+    border-radius: 60px;
+    position: relative;
+    top: -550px;
+    left: 510px;
+    border-style: solid;
+    border-color: black;
+  }
+  .head{
+    /* height: 100px;
+    width: 100px;
+    background-color: aliceblue; */
+   
+    margin-left: 505px;
+    margin-top: -200px;
+    position: relative;
+    z-index: 1;
+    text-shadow: 
+        5px 5px 5px palevioletred;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+  
+

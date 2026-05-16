@@ -1,0 +1,18 @@
+body{
+    background-color: pink;
+}
+.flex1{
+    margin-left: 360px;
+}
+.flex2{
+  margin-left: 50px;
+}
+.flex3{
+    margin-left: 50px;
+}
+.flex4{
+    margin-left: 50px;
+}
+.flex{
+    display: flex;
+}

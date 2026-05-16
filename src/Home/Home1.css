@@ -1,0 +1,232 @@
+.algin{
+    height: 100px;
+    width: 1550px;
+    background-color: lavender;
+    border-style: double;
+    border-width: 5px;
+    border-color: palevioletred;
+    display: flex;
+    align-items: center;
+}
+.navbar{
+    text-decoration: none;
+}
+.navbar:hover{
+    color: pink;
+}
+.navbar1{
+    text-decoration: none;
+    top: 20px;
+    position: relative;
+}
+.navbar1:hover{
+    color: pink;
+}
+.title{
+   
+    color: black;
+    position: relative;
+    text-shadow: 
+        5px 5px 5px palevioletred;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        left: 500px;
+}
+.Login{
+    position: relative;
+    top: 10px;
+    left: 880px;
+}
+.Signup{
+    position: relative;
+    top: 10px;
+    left: 900px;
+}
+.link1{
+    text-decoration: none;
+    color: black;
+}
+.link1:hover{
+    color: pink;
+}
+.link2{
+    text-decoration: none;
+    color: black;
+}
+.link2:hover{
+    color: pink;
+}
+.button{
+    position: relative;
+    top: 4px;
+    left: 900px;
+}
+.picture{
+    display: flex;
+}
+.bigcircle{
+    height: 70px;
+    width: 70px;
+    background-color:pink;
+    border-radius: 50%;
+    position: relative;
+    top: 10px;
+    left: 550px;
+}
+.ear1{
+    height: 30px;
+    width: 30px;
+    background-color: pink;
+    border-radius: 50%;
+    position: relative;
+    left: 525px;
+   top: -3px;
+}
+.ear2{
+    height: 30px;
+    width: 30px;
+    background-color: pink;
+    border-radius: 50%;
+    position: relative;
+    left: 445px;
+    top: -3px;
+}
+.eye1{
+    height: 7px;
+    width: 7px;
+    background-color: black;
+    border-radius: 50%;
+    position: relative;
+    z-index: 1;
+    left: 470px;
+    top: 30px;
+}
+.eye2{
+    height: 7px;
+    width: 7px;
+    background-color: black;
+    border-radius: 50%;
+    position: relative;
+    z-index: 1;
+    left: 430px;
+    top: 30px;
+}
+.nose{
+    width: 0;
+    height: 0;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-bottom: 10px solid black; 
+    position: relative;
+    z-index: 1;
+    border-radius: 50%;
+    left: 438px;
+    top: 45px;
+}
+.boxes{
+    height: 1000px;
+    width: 120px;
+   background-color: lavender;
+   padding-top: 50px;
+    border-right-style: double;
+    border-width: 5px;
+    border-color: palevioletred;
+    margin: 0%;
+    list-style-type: none;
+ }
+
+ .image1{
+    height: 100px;
+    width: 100px;
+    border-radius: 60px;
+    position: relative;
+    top: -1100px;
+    left: 700px;
+    border-style: solid;
+    border-color: black;
+  }
+  .image2{
+    height: 100px;
+    width: 100px;
+    border-radius: 60px;
+    position: relative;
+    top: -1300px;
+    left: 500px;
+    border-style: solid;
+    border-color: black;
+  }
+  .image3{
+    height: 100px;
+    width: 100px;
+    border-radius: 60px;
+    position: relative;
+    top: -1310px;
+    left: 300px;
+    border-style: solid;
+    border-color: black;
+  }
+  .image4{
+    height: 100px;
+    width: 100px;
+    border-radius: 60px;
+    position: relative;
+    top: -1250px;
+    left: 300px;
+    border-style: solid;
+    border-color: black;
+  }
+  .image5{
+    height: 100px;
+    width: 100px;
+    border-radius: 60px;
+    position: relative;
+    top: -1350px;
+    left: 700px;
+    border-style: solid;
+    border-color: black;
+  }
+  .image6{
+    height: 100px;
+    width: 100px;
+    border-radius: 60px;
+    position: relative;
+    top: -1350px;
+    left: 510px;
+    border-style: solid;
+    border-color: black;
+  }
+  .heads{
+    margin-left: 505px;
+    top: -790px;
+    position: relative;
+    z-index: 1;
+    text-shadow: 
+        5px 5px 5px palevioletred;
+        font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.boxes1{
+    height: 120px;
+    width: 120px;
+    border-radius: 70px;
+    background-color:lavenderblush;
+    border-style: solid;
+    border-color: black;
+    position: relative;
+    left: 500px;
+    top: -880px;
+   }
+
+
+   .aligns1{
+    margin-left: 1100px;
+    
+ }
+ .aligns2{
+    display: flex;
+    
+ }  
+
+ .unlist{
+    margin-left: 1100px;
+    margin-top: -1850px;
+    
+   }

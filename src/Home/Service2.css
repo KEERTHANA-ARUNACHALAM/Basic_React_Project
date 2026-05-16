@@ -1,0 +1,20 @@
+.desi2{
+  position: relative;
+  left: 13px;
+}
+.desi3{
+    position: relative;
+    left: 13px;
+  }
+  .desi4{
+    position: relative;
+    left: 210px;
+  }
+  .desi5{
+    position: relative;
+    left: -110px;
+    top: 50px;
+  }
+body{
+    background-color: pink;
+}
